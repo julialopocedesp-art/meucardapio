@@ -1,0 +1,111 @@
+/* ------------------------------------------- */
+/* 1. RESET E BOX MODEL (FUNDAMENTOS) */
+/* ------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5f5;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ------------------------------------------- */
+/* 2. CABEÇALHO E CONTÊINER PRINCIPAL */
+/* ------------------------------------------- */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+header .lopo img {
+  max-width: 150px;
+  height: auto;
+}
+.botoes {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+.botoes:hover {
+  background-color: #0056b3;
+}
+
+/* ------------------------------------------- */
+/* 3. CONTAINER DE CARDS (PARA A PÁGINA DE CARDÁPIO) */
+/* ------------------------------------------- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* ------------------------------------------- */
+/* 4. ESTILO DOS CARDS (ITENS FLEX) */
+/* ------------------------------------------- */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 300px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card img {
+  width: 100%;
+  max-width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  margin: 10px 0 5px 0;
+}
+.card p {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  color: #555;
+}
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Se você for colocar um botão dentro do card, pode usar algo como: */
+.card .botao-pedido {
+  margin-top: auto;
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+.card .botao-pedido:hover {
+  background-color: #1e7e34;
+}
+
+
+/* ------------------------------------------- */
+/* 6. RODAPÉ */
+/* ------------------------------------------- */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #666;
+}
